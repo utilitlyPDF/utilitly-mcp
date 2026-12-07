@@ -7,7 +7,7 @@
 
 # @utilitly/mcp
 
-[![Utilitly PDF MCP server](https://mcprush.com/badge/utilitly-pdf-mcp/card.svg)](https://mcprush.com/to/utilitly-pdf-mcp?ref=badge)
+[![Utilitly PDF MCP server](https://mcprush.com/badge/utilitly-pdf-mcp/card.svg)](https://mcprush.com/to/utilitly-pdf-mcp?ref=badge) [![utilitlyPDF/utilitly-mcp MCP server](https://glama.ai/mcp/servers/utilitlyPDF/utilitly-mcp/badges/score.svg)](https://glama.ai/mcp/servers/utilitlyPDF/utilitly-mcp)
 
 A PDF and image MCP server for Claude, the ChatGPT desktop app, Codex, Gemini CLI, Cursor and any other app that can run a local MCP server. Ask your AI to merge, split, rotate, delete, reorder or duplicate pages, or to crop a photo, and it does the work with files on your own computer.
 
