@@ -41,7 +41,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/server": "^2.3.1",
-    "@utilitly/image-crop": "file:../utilitly-images/packages/image-crop",
+    "@utilitly/image-crop": "^0.1.0",
     "@utilitly/pdf-delete-pages": "^0.1.0",
     "@utilitly/pdf-duplicate-pages": "^0.1.0",
     "@utilitly/pdf-merge": "^0.1.0",
